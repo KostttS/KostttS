@@ -3,42 +3,6 @@
   "description": "Evidence log for every two-hour Threads/Instagram content review; never claim competitor post analysis without direct post URLs and verified engagement metrics.",
   "entries": [
     {
-      "checked_at": "2026-11-12T14:36:51Z",
-      "local_slot": "2026-11-12 16:00 Asia/Jerusalem",
-      "type": "two_hour_deep_review",
-      "sources": {
-        "threads_runtime_pointer": "2026-11-12T11:46:25Z",
-        "threads_artifact": "threads-runtime-43211665066-1",
-        "threads_analytics": "artifact not extracted; current metrics and inbox unverified",
-        "instagram_metricool": "IGPO02/03/06/08/12/14/28 rows=[]",
-        "external_threads": "No fresh independently verified Threads post engagement metrics",
-        "public_source": "https://t.me/s/freelansim_ru; project summaries visible, original project date/open status unverified"
-      },
-      "lead_hunt": {
-        "telegram_scan_at": "2026-11-12T13:39:13Z",
-        "telegram_messages_inspected": 1,
-        "telegram_rejected": 1,
-        "telegram_possible_orders": 0,
-        "web_scout_at": "2026-11-12T14:00:49Z",
-        "web_cards_checked": 12,
-        "web_matching_open_recent_projects": 0,
-        "confirmed_paid_clients": 0,
-        "watchdog_commit": "28136f467a574f5fdc2791d669aa58ce155f8922",
-        "watchdog_run": "not confirmed (commit workflow runs returned [])"
-      },
-      "decision": {
-        "scale": "No measurable evidence",
-        "remove": "No changes",
-        "test": "Check original Habr Freelance project links and eligibility before promoting source; do not infer verified buyers from digest",
-        "queue_changed": false,
-        "reason": "Fresh own Threads metrics and verified external engagement unavailable; Instagram returned no rows",
-        "messages_sent_confirmed": 0,
-        "new_buyer_replies_confirmed": 0,
-        "active_negotiations_confirmed": 0,
-        "paid_orders_confirmed": 0
-      }
-    },
-    {
       "checked_at": "2026-11-13T06:40:26Z",
       "local_slot": "2026-11-13 08:00 Asia/Jerusalem",
       "type": "two_hour_deep_review",
@@ -928,6 +892,38 @@
         "new_buyer_replies_confirmed": 0,
         "active_negotiations_confirmed": 0,
         "paid_orders_confirmed": 0
+      }
+    },
+    {
+      "checked_at": "2026-11-22T18:34:00Z",
+      "local_slot": "2026-11-22 20:00 Asia/Jerusalem",
+      "type": "two_hour_deep_review_limited",
+      "sources": {
+        "threads_runtime_pointer": "2026-11-17T11:04:00Z stale; artifact not extracted",
+        "instagram_metricool": "2026-11-15 to 22 posts analytics rows=[]; scheduled posts rows=[]",
+        "external_threads": "fresh independently verified engagement metrics unavailable",
+        "external_web": "public Telegram searches returned design-only jobs and an employed TypeScript developer vacancy; no verified buyer request matching mobile stack"
+      },
+      "lead_hunt": {
+        "direct_report_at": "2026-11-22T11:17:44Z",
+        "direct_posts_checked": 101,
+        "direct_candidates": 0,
+        "direct_notifications_new": 0,
+        "known_notifications_total": 7,
+        "outreach_verified": 0,
+        "replies_verified": 0,
+        "wins_verified": 0,
+        "scan_at": "2026-11-22T16:11:37Z",
+        "scan_status": "completed",
+        "scan_messages": 5,
+        "scan_alerts": 0,
+        "source_audit_at": "2026-11-22T15:14:29Z",
+        "sources_promoted": 0
+      },
+      "decision": {
+        "queue_changed": false,
+        "reason": "No verified fresh comparative metrics or qualifying buyer requests; avoid speculative changes and duplicate notifications",
+        "test": "Grounded local contradiction for future HERO only after own performance data verified"
       }
     }
   ]
