@@ -3,40 +3,6 @@
   "description": "Evidence log for every two-hour Threads/Instagram content review; never claim competitor post analysis without direct post URLs and verified engagement metrics.",
   "entries": [
     {
-      "checked_at": "2026-11-12T12:40:00Z",
-      "local_slot": "2026-11-12 14:00 Asia/Jerusalem",
-      "type": "two_hour_deep_review",
-      "sources": {
-        "threads_runtime_pointer": "2026-11-12T11:46:25Z",
-        "threads_runtime_artifact": "threads-runtime-43211665066-1",
-        "threads_artifact_contents": "artifact identified but not extracted; own post and inbox metrics unavailable",
-        "instagram_metricool": "2026-11-12 14:38 local; IGPO02/03/06/08/12/14/28 returned rows=[]; scheduled posts data=[]",
-        "public_search": "2026-11-12; public Telegram @job_for_bots buyer briefs found, publication dates and current acceptance unverified; no reliable Threads competitor engagement metrics"
-      },
-      "own_threads": [],
-      "instagram": [],
-      "external_threads": [],
-      "lead_hunt": {
-        "telegram_latest_completed": "2026-11-12T10:39:45Z",
-        "new_rejections_reviewed": 9,
-        "confirmed_false_negatives": 0,
-        "web_scout_latest": "2026-11-12T05:35:40Z",
-        "web_scout_new_candidates": 0,
-        "confirmed_paid_clients": 0
-      },
-      "decision": {
-        "scale": "No measured basis",
-        "remove": "No changes",
-        "test": "Validate project-based Telegram bot/Mini App briefs and seek reachable direct customers",
-        "queue_changed": false,
-        "reason": "No reliable comparable own Instagram/Threads or external Threads metrics; GitHub artifact not extracted",
-        "messages_sent_confirmed": 0,
-        "new_buyer_replies_confirmed": 0,
-        "active_negotiations_confirmed": 0,
-        "paid_orders_confirmed": 0
-      }
-    },
-    {
       "checked_at": "2026-11-12T14:36:51Z",
       "local_slot": "2026-11-12 16:00 Asia/Jerusalem",
       "type": "two_hour_deep_review",
@@ -925,6 +891,43 @@
         "test": "concrete lived contradiction with grounded facts, separate from buyer-facing calls to action",
         "queue_changed": false,
         "reason": "no current own/external performance evidence; avoid speculative edits"
+      }
+    },
+    {
+      "checked_at": "2026-11-22T14:42:35Z",
+      "local_slot": "2026-11-22 16:00 Asia/Jerusalem",
+      "type": "two_hour_deep_review",
+      "sources": {
+        "threads_runtime_pointer": "2026-11-17T11:04:00Z; stale",
+        "threads_runtime_artifact": "not extracted; current own metrics and inbox unverified",
+        "instagram_metricool": "2026-11-22: Instagram posts analytics rows=[]; scheduled data=[]",
+        "external_threads": "no independently verified current Threads competitor engagement metrics",
+        "public_search": "2026-11-22 public Telegram preview @job_for_bots; undated posts, not treated as fresh confirmed leads"
+      },
+      "own_threads": [],
+      "instagram": [],
+      "external_threads": [],
+      "lead_hunt": {
+        "direct_scout_at": "2026-11-22T11:17:44Z",
+        "direct_scout_new_candidates": 0,
+        "telegram_last_completed": "2026-11-22T11:30:05Z",
+        "telegram_possible_orders_automated": 1,
+        "telegram_alerts_sent": 1,
+        "telegram_alert_human_verified": false,
+        "rejections_recent_reviewed": 12,
+        "potential_false_negative": "https://t.me/needdev/12804 (bot request; original unavailable, no code change)",
+        "confirmed_paid_clients": 0
+      },
+      "decision": {
+        "scale": "No measured basis",
+        "remove": "No changes",
+        "test": "Verify original buyer posts and improve source coverage only with confirmed evidence",
+        "queue_changed": false,
+        "reason": "Own Threads artifact stale/unextracted; Instagram empty; external posts lack verifiable age and engagement",
+        "messages_sent_confirmed": 0,
+        "new_buyer_replies_confirmed": 0,
+        "active_negotiations_confirmed": 0,
+        "paid_orders_confirmed": 0
       }
     }
   ]
