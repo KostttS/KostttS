@@ -3,32 +3,6 @@
   "description": "Evidence log for every two-hour Threads/Instagram content review; never claim competitor post analysis without direct post URLs and verified engagement metrics.",
   "entries": [
     {
-      "checked_at": "2026-11-12T08:42:41Z",
-      "local_slot": "2026-11-12 10:00 Asia/Jerusalem",
-      "sources": {
-        "threads_runtime_pointer_updated_at": "2026-11-12T03:26:38Z",
-        "threads_runtime_artifact": "threads-runtime-43148011014-1",
-        "artifact_contents": "not extracted this pass",
-        "instagram_metricool_checked_at": "2026-11-12T08:42:41Z",
-        "instagram_metricool_result": "rows:[]",
-        "public_web_search": "search results found, no 3 verified current competitor posts with engagement metrics"
-      },
-      "own_threads": [],
-      "instagram": [],
-      "external_threads": [],
-      "lead_hunt": {
-        "telegram_scan_at": "2026-11-12T08:11:27Z",
-        "telegram_new_rejections_reviewed": 11,
-        "confirmed_paid_clients": 0,
-        "web_scout_at": "2026-11-12T05:35:40Z",
-        "web_scout_new_candidates": 0,
-        "manually_reviewed_connect_cards": 3,
-        "qualifying_original_project": "https://connect.tg/orders/6f6e503a-aa30-479a-a542-defc6b5c8510",
-        "caveat": "Kwork-origin original not opened; Connect says open, 2 replies via Connect only; no confirmed buyer contact"
-      },
-      "decision": "No content queue change without measured social performance; Android Developer Flutter Kotlin is salaried-role-style, messenger 500-1500 RUB too low, Mind Map 10000-30000 RUB native Swift with low implied hourly pay. Telegram publisher has 3 unpublished posts, needs separate 6 image assets and PR; not created."
-    },
-    {
       "checked_at": "2026-11-12T12:40:00Z",
       "local_slot": "2026-11-12 14:00 Asia/Jerusalem",
       "type": "two_hour_deep_review",
@@ -922,6 +896,35 @@
         "test": "Commercial buyer calls to action separately from broad HERO",
         "queue_changed": false,
         "reason": "Current own Threads artifact and competitor metrics unavailable; insufficient evidence for safe queue rewrite"
+      }
+    },
+    {
+      "checked_at_utc": "2026-11-22T08:36:00Z",
+      "local_slot": "2026-11-22 10:00 Asia/Jerusalem",
+      "type": "two_hour_deep_review",
+      "sources": {
+        "threads_runtime_pointer": "2026-11-17T11:04:00Z; stale; artifact unavailable in this run",
+        "instagram_metricool": "2026-11-15..22 IGPO02/03/06/08/12/14 rows=[]; scheduled=[]",
+        "external_search": "2026-11-22 public RU/EN searches; no verifiable current competitor Threads post metrics"
+      },
+      "own_threads": "current API metrics/inbox unavailable; shorts post ~1100 views user-reported only",
+      "own_instagram": "no rows returned; not evidence of zero engagement",
+      "external_posts": [],
+      "lead_hunt": {
+        "telegram_scan": "2026-11-22T08:04:04Z completed, 6 inspected, 0 alerts",
+        "direct_scout": "2026-11-22T03:10:18Z, 90 recent posts, 0 candidates, 0 notifications; designwork five-day coverage incomplete",
+        "rejections": "26 records since 2026-11-21 reviewed, one potential bot request @needdev/12804 but original unavailable; not verified",
+        "known_notifications": 7,
+        "confirmed_outreach": 0,
+        "confirmed_replies": 0,
+        "confirmed_wins": 0
+      },
+      "decision": {
+        "scale": "none without verified comparative metrics",
+        "remove": "sterile abstract polls from future content strategy",
+        "test": "concrete lived contradiction with grounded facts, separate from buyer-facing calls to action",
+        "queue_changed": false,
+        "reason": "no current own/external performance evidence; avoid speculative edits"
       }
     }
   ]
