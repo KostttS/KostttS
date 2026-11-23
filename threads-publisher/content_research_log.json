@@ -3,35 +3,6 @@
   "description": "Evidence log for every two-hour Threads/Instagram content review; never claim competitor post analysis without direct post URLs and verified engagement metrics.",
   "entries": [
     {
-      "at": "2026-11-13T10:39:21+02:00",
-      "type": "deep_comparative_analysis",
-      "runtime": {
-        "pointer_run_id": "43383497228",
-        "pointer_updated_at": "2026-11-13T07:09:18Z",
-        "artifact_contents": "not extracted in this review",
-        "own_threads_metrics": "unavailable",
-        "inbox": "not independently verified"
-      },
-      "instagram": {
-        "period": "2026-11-06 to 2026-11-13",
-        "metricool_feed_post_rows": 0,
-        "scheduled_posts_next_3d": 0
-      },
-      "external": {
-        "fresh_verified_threads_examples": "unavailable",
-        "alternative_web_search": "Public Telegram search yielded old or unrelated posts, no fresh verified buyer post; no competitor Threads metrics verified"
-      },
-      "lead_hunter": {
-        "last_completed_scan": "2026-11-13T07:41:27Z",
-        "checked_sources": 8,
-        "inspected_messages": 1,
-        "alerts_sent": 0,
-        "web_scout_last_report": "2026-11-13T02:10:31Z",
-        "new_verified_paid_orders": 0
-      },
-      "decision": "No evidence-based content queue change. Watchdog triggered for stale mobile lead scan; workflow run not yet confirmed."
-    },
-    {
       "at": "2026-11-13T12:36:27+02:00",
       "type": "deep_comparative_analysis",
       "runtime": {
@@ -920,6 +891,45 @@
       "decision": {
         "queue_changed": false,
         "reason": "No verified own or competitor engagement/conversion metrics; no valid new buyer request. No watchdog commit because last scan was within 50 minutes."
+      }
+    },
+    {
+      "at": "2026-11-23T18:34:00+02:00",
+      "type": "two_hour_deep_review_limited",
+      "threads": {
+        "runtime_pointer": "2026-11-17T11:04:00Z",
+        "fresh_metrics": "unavailable; runtime artifact not extracted",
+        "inbox": "not verified"
+      },
+      "instagram": {
+        "metricool_period": "2026-11-16 to 2026-11-23",
+        "post_rows": 0,
+        "scheduled_rows": 0
+      },
+      "external": {
+        "web_queries": 3,
+        "verified_recent_threads_examples": 0,
+        "reason": "public search returned no matching results; no verifiable public engagement"
+      },
+      "lead_hunter": {
+        "direct_report_at": "2026-11-23T08:59:30Z",
+        "recent_posts_checked": 103,
+        "candidates": 1,
+        "notifications_new": 0,
+        "notified_total": 8,
+        "confirmed_outreach": 0,
+        "confirmed_replies": 0,
+        "confirmed_won": 0,
+        "telegram_scan_at": "2026-11-23T11:08:19Z",
+        "telegram_scan_status": "completed",
+        "telegram_messages": 5,
+        "telegram_alerts": 0,
+        "source_audit_promoted": 0
+      },
+      "decision": {
+        "queue_changed": false,
+        "reason": "No fresh verified engagement or buyer conversations; avoid duplicate notifications and speculative edits. Last GitHub report stale; cannot infer current Actions status.",
+        "watchdog_trigger": false
       }
     }
   ]
