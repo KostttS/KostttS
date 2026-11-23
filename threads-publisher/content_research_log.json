@@ -3,44 +3,6 @@
   "description": "Evidence log for every two-hour Threads/Instagram content review; never claim competitor post analysis without direct post URLs and verified engagement metrics.",
   "entries": [
     {
-      "checked_at": "2026-11-13T06:40:26Z",
-      "local_slot": "2026-11-13 08:00 Asia/Jerusalem",
-      "type": "two_hour_deep_review",
-      "sources": {
-        "threads_runtime_pointer": "2026-11-13T00:34:42Z",
-        "threads_analytics": "runtime artifact not extracted; fresh own metrics and inbox unavailable",
-        "instagram_metricool": "not retrieved in this run",
-        "external_threads": "web search did not provide independently verified recent Threads engagement metrics",
-        "public_search": "fresh public search produced irrelevant or historical posts, no verified paid mobile app order"
-      },
-      "lead_hunt": {
-        "telegram_scan_at": "2026-11-13T05:40:28Z",
-        "telegram_sources_checked": 8,
-        "telegram_messages_inspected": 0,
-        "telegram_alerts_sent": 0,
-        "rejected_archive_total": 495,
-        "rejected_since_nov12": 53,
-        "recent_rejected_sample": "reviewed excerpt keyword candidates; seller ads, unrelated vacancies, and general no-code news; no proven false negative",
-        "web_scout_at": "2026-11-13T02:10:31Z",
-        "web_cards_checked": 12,
-        "web_matches": 0,
-        "verified_paid_clients": 0,
-        "watchdog_commit": "7475fe15565ca20cb1a01c2936bc582b93541439",
-        "watchdog_run": "workflow appearance not yet confirmed"
-      },
-      "decision": {
-        "scale": "insufficient evidence",
-        "remove": "no unverified source promoted",
-        "test": "investigate stale Connect web scout and obtain valid Threads artifact metrics",
-        "queue_changed": false,
-        "reason": "no measured conversion evidence",
-        "messages_sent_confirmed": 0,
-        "new_buyer_replies_confirmed": 0,
-        "active_negotiations_confirmed": 0,
-        "paid_orders_confirmed": 0
-      }
-    },
-    {
       "at": "2026-11-13T10:39:21+02:00",
       "type": "deep_comparative_analysis",
       "runtime": {
@@ -924,6 +886,40 @@
         "queue_changed": false,
         "reason": "No verified fresh comparative metrics or qualifying buyer requests; avoid speculative changes and duplicate notifications",
         "test": "Grounded local contradiction for future HERO only after own performance data verified"
+      }
+    },
+    {
+      "at": "2026-11-23T02:40:57+02:00",
+      "type": "deep_comparative_analysis",
+      "threads": {
+        "runtime_pointer_updated": "2026-11-17T11:04:00Z",
+        "fresh_metrics": "unavailable; artifact not extracted",
+        "inbox": "not verified"
+      },
+      "instagram": {
+        "metricool_period": "2026-11-17 to 2026-11-23",
+        "feed_post_rows": 0
+      },
+      "external": {
+        "search": "public web search returned stale/unrelated Telegram vacancies; no verifiable recent Threads engagement metrics",
+        "verified_competitor_examples": 0
+      },
+      "lead_hunter": {
+        "last_completed_scan": "2026-11-23T00:14:09Z",
+        "messages_inspected": 7,
+        "alerts_sent": 0,
+        "direct_report_updated": "2026-11-22T19:34:52Z",
+        "notified_total": 8,
+        "confirmed_outreach": 0,
+        "confirmed_replies": 0,
+        "confirmed_won": 0,
+        "rejected_archive_entries": 920,
+        "recent_sample": "seller advertisements and explicitly labeled KORNCODE TEST messages; no verified buyer missed",
+        "source_audit": "8 candidates checked; 0 promoted"
+      },
+      "decision": {
+        "queue_changed": false,
+        "reason": "No verified own or competitor engagement/conversion metrics; no valid new buyer request. No watchdog commit because last scan was within 50 minutes."
       }
     }
   ]
