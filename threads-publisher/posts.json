@@ -816,5 +816,89 @@
     "publish_at": "2026-11-07T17:20:00Z",
     "text": "An MVP doesn't need every feature from the client's website.\n\nIf the first mobile release can handle one real task—booking, job status or payment confirmation—test that flow before adding ten more screens.\n\nI build Flutter/FlutterFlow apps with Firebase/Supabase and APIs, and can take on the mobile part of an agency's funded client project.\n\nAgency owner? DM the backend stack and the one workflow your client needs first.\n\nPortfolio: https://www.behance.net/24512dab",
     "content_type": "commercial"
+  },
+  {
+    "id": "threads-2026-11-29-recovery-1",
+    "publish_at": "2026-11-29T07:15:00Z",
+    "text": "В приложении банка можно за минуту перевести деньги на другой конец света. А чтобы отменить подписку на какой-нибудь сервис, приходится проходить квест из пяти экранов. Удивительно, как быстро исчезает удобство, когда деньги должны перестать поступать.",
+    "content_type": "viral_hero"
+  },
+  {
+    "id": "threads-2026-11-29-recovery-2",
+    "publish_at": "2026-11-29T17:15:00Z",
+    "text": "После сбоя сервера мало просто вернуть приложение в онлайн. Нужно проверить вход, фотографии, оплату и продление подписок: каждый из этих процессов может сломаться отдельно. Именно поэтому резервная копия без проверенного восстановления — ещё не страховка.",
+    "content_type": "commercial"
+  },
+  {
+    "id": "threads-2026-11-30-recovery-1",
+    "publish_at": "2026-11-30T07:15:00Z",
+    "text": "Самый странный эффект искусственного интеллекта: написать письмо стало проще, а читать письма — тяжелее. Теперь даже просьбу из двух предложений можно превратить в страницу без единой новой мысли.",
+    "content_type": "viral_hero"
+  },
+  {
+    "id": "threads-2026-11-30-recovery-2",
+    "publish_at": "2026-11-30T17:15:00Z",
+    "text": "Есть действующее приложение на FlutterFlow, но сломалась авторизация, загрузка фото или интеграция оплаты? Берусь за отдельные технические доработки FlutterFlow, Firebase и Supabase. Напишите, что перестало работать и на какой платформе. Портфолио: https://www.behance.net/24512dab",
+    "content_type": "direct_buyer"
+  },
+  {
+    "id": "threads-2026-12-01-recovery-1",
+    "publish_at": "2026-12-01T07:15:00Z",
+    "text": "У техники есть удивительная особенность: пока всё работает, никто не знает, кто это настроил. Стоит одному сервису перестать отвечать — внезапно выясняется, что на нём держится половина бизнеса.",
+    "content_type": "viral_hero"
+  },
+  {
+    "id": "threads-2026-12-01-recovery-2",
+    "publish_at": "2026-12-01T17:15:00Z",
+    "text": "A field-service app should help a technician finish a job, not turn them into a data-entry clerk. Location, photos and job status belong in one short workflow. Every unnecessary screen costs time on every visit.",
+    "content_type": "commercial"
+  },
+  {
+    "id": "threads-2026-12-02-recovery-1",
+    "publish_at": "2026-12-02T07:15:00Z",
+    "text": "Когда покупаешь вещь, она твоя. Когда покупаешь современное устройство, иногда выясняется, что часть его функций тебе сдают в аренду. Интересно, где проходит граница между покупкой и подпиской.",
+    "content_type": "viral_hero"
+  },
+  {
+    "id": "threads-2026-12-02-recovery-2",
+    "publish_at": "2026-12-02T17:15:00Z",
+    "text": "Need a mobile MVP or a specific fix in an existing FlutterFlow app? I work with Flutter, Firebase, Supabase and API integrations. Send the current stack and the workflow you need implemented. Portfolio: https://www.behance.net/24512dab",
+    "content_type": "direct_buyer"
+  },
+  {
+    "id": "threads-2026-12-03-recovery-1",
+    "publish_at": "2026-12-03T07:15:00Z",
+    "text": "Раньше, чтобы потерять важный документ, нужно было потерять бумагу. Теперь достаточно забыть, на какой из пяти аккаунтов он сохранён.",
+    "content_type": "viral_hero"
+  },
+  {
+    "id": "threads-2026-12-03-recovery-2",
+    "publish_at": "2026-12-03T17:15:00Z",
+    "text": "Для сервиса помощи на дороге важен не красивый каталог сам по себе, а возможность быстро связать клиента с подходящим мастером. Геолокация, актуальный статус и понятный способ связи — три вещи, которые стоит проверять на реальных сценариях.",
+    "content_type": "commercial"
+  },
+  {
+    "id": "threads-2026-12-04-recovery-1",
+    "publish_at": "2026-12-04T07:15:00Z",
+    "text": "A phone with a thousand features still becomes almost useless when its battery dies. Sometimes the least glamorous feature is the one that matters most.",
+    "content_type": "viral_hero"
+  },
+  {
+    "id": "threads-2026-12-04-recovery-2",
+    "publish_at": "2026-12-04T17:15:00Z",
+    "text": "Когда бизнес переносит данные на новый сервер, главный вопрос не «запустилась ли база», а «может ли клиент выполнить привычное действие». Проверка полного пользовательского сценария важнее зелёной галочки в панели сервера.",
+    "content_type": "commercial"
+  },
+  {
+    "id": "threads-2026-12-05-recovery-1",
+    "publish_at": "2026-12-05T07:15:00Z",
+    "text": "Удивительно, сколько времени люди готовы потратить на поиск скидки в интернете. И как редко считают стоимость собственного времени, потраченного на этот поиск.",
+    "content_type": "viral_hero"
+  },
+  {
+    "id": "threads-2026-12-05-recovery-2",
+    "publish_at": "2026-12-05T17:15:00Z",
+    "text": "Нужна интеграция API, платежей или базы данных в мобильное приложение? Работаю с существующими проектами FlutterFlow/Flutter, в том числе с Supabase и Firebase. Можно начать с одной конкретной задачи. Портфолио: https://www.behance.net/24512dab",
+    "content_type": "direct_buyer"
   }
 ]
