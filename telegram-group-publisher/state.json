@@ -17,7 +17,8 @@
     "round-robin-order-routing",
     "backend-access-rules",
     "api-or-webhook",
-    "separate-payment-attempts"
+    "separate-payment-attempts",
+    "202612-cablemap-port-trace"
   ],
   "history": [
     {
@@ -223,7 +224,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-cablemap-port-trace",
+      "message_id": 375,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-03T16:35:53.843640+02:00",
+      "caption_sha256": "743d87c5fb90781774af91c051a7773351fe5b0898ae919d2382c639b1148034",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-11-15"
+  "last_publish_date": "2026-12-03"
 }
