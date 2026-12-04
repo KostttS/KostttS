@@ -18,7 +18,8 @@
     "backend-access-rules",
     "api-or-webhook",
     "separate-payment-attempts",
-    "202612-cablemap-port-trace"
+    "202612-cablemap-port-trace",
+    "202612-roadhelp-distance"
   ],
   "history": [
     {
@@ -236,7 +237,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-roadhelp-distance",
+      "message_id": 376,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-04T22:24:05.772308+02:00",
+      "caption_sha256": "8511bc9019da8e95947cd527510aa97b7c84a0a51c1cdc89a3b4018bc23acc8b",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-03"
+  "last_publish_date": "2026-12-04"
 }
