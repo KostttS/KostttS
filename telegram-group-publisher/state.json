@@ -19,7 +19,8 @@
     "api-or-webhook",
     "separate-payment-attempts",
     "202612-cablemap-port-trace",
-    "202612-roadhelp-distance"
+    "202612-roadhelp-distance",
+    "202612-app-offline"
   ],
   "history": [
     {
@@ -249,7 +250,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-app-offline",
+      "message_id": 378,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-06T21:56:39.553563+02:00",
+      "caption_sha256": "a03a5ff1d7ccaa9cd92f06ee9253c7076088909b1f541f14e78ef3c846ec009c",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-04"
+  "last_publish_date": "2026-12-06"
 }
