@@ -1,11 +1,11 @@
 {
   "before": {
-    "audited_at": "2026-12-04T08:59:27.929081+02:00",
+    "audited_at": "2026-12-11T04:48:59.906893+02:00",
     "chat": {
       "username": "mobileapplication2026",
       "title": "Мобильные приложения для бизнеса | FlutterFlow",
       "description": "Мобильные приложения для бизнеса: FlutterFlow, Firebase/Supabase, API, платежи, карты, push, App Store/Google Play. Кейсы и практические разборы. Проект: oxta.ha@gmail.com | Портфолио: behance.net/24512dab | github.com/KostttS",
-      "member_count": 72,
+      "member_count": 74,
       "permissions": {
         "can_send_messages": false,
         "can_send_media_messages": false,
@@ -40,18 +40,18 @@
       }
     },
     "publishing": {
-      "published_count": 19,
-      "latest_message_id": 375
+      "published_count": 21,
+      "latest_message_id": 378
     }
   },
   "actions": [],
   "after": {
-    "audited_at": "2026-12-04T08:59:29.612232+02:00",
+    "audited_at": "2026-12-11T04:49:01.825493+02:00",
     "chat": {
       "username": "mobileapplication2026",
       "title": "Мобильные приложения для бизнеса | FlutterFlow",
       "description": "Мобильные приложения для бизнеса: FlutterFlow, Firebase/Supabase, API, платежи, карты, push, App Store/Google Play. Кейсы и практические разборы. Проект: oxta.ha@gmail.com | Портфолио: behance.net/24512dab | github.com/KostttS",
-      "member_count": 72,
+      "member_count": 74,
       "permissions": {
         "can_send_messages": false,
         "can_send_media_messages": false,
@@ -86,8 +86,8 @@
       }
     },
     "publishing": {
-      "published_count": 19,
-      "latest_message_id": 375
+      "published_count": 21,
+      "latest_message_id": 378
     }
   }
 }
