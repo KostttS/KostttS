@@ -1,8 +1,18 @@
 {
   "version": 2,
-  "last_hour": "2026-11-17 13",
-  "last_scan_at": "2026-11-17T11:02:15.071602+00:00",
+  "last_hour": "2026-12-12 17",
+  "last_scan_at": "2026-12-12T15:22:08.871623+00:00",
   "seen": {
+    "DgpqADnjVLw": {
+      "first_seen_at": "2026-12-12T15:22:08.871623+00:00",
+      "last_seen_at": "2026-12-12T15:22:08.871623+00:00",
+      "url": "https://www.threads.com/@angelstarr521/post/DgpqADnjVLw"
+    },
+    "Dgz9NgTCJ3b": {
+      "first_seen_at": "2026-12-12T15:22:08.871623+00:00",
+      "last_seen_at": "2026-12-12T15:22:08.871623+00:00",
+      "url": "https://www.threads.com/@haseebnazim4/post/Dgz9NgTCJ3b"
+    },
     "Dfu7u7JlB7v": {
       "first_seen_at": "2026-11-14T19:51:32.354034+00:00",
       "last_seen_at": "2026-11-17T11:02:15.071602+00:00",
