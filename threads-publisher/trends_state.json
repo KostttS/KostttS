@@ -1,9 +1,44 @@
 {
   "schema_version": 3,
-  "last_slot": "2026-12-13 02",
-  "last_scan_at": "2026-12-13T00:37:47.129304+00:00",
+  "last_slot": "2026-12-14 06",
+  "last_scan_at": "2026-12-14T04:41:16.177959+00:00",
   "status": "verified_public_sample",
   "posts": {
+    "Dg2EsKIEuHK": {
+      "first_seen_unix": 1797122267,
+      "last_seen_unix": 1797223276,
+      "likes": 144,
+      "replies": 2,
+      "reposts": 4
+    },
+    "Dg4zC2rkqq5": {
+      "first_seen_unix": 1797223276,
+      "last_seen_unix": 1797223276,
+      "likes": 262,
+      "replies": 1,
+      "reposts": 19
+    },
+    "Dg5P5roDYwN": {
+      "first_seen_unix": 1797223276,
+      "last_seen_unix": 1797223276,
+      "likes": 31,
+      "replies": 16,
+      "reposts": 0
+    },
+    "Dg16UXkjqYb": {
+      "first_seen_unix": 1797223276,
+      "last_seen_unix": 1797223276,
+      "likes": 4,
+      "replies": 4,
+      "reposts": 0
+    },
+    "Dg6YhEME2LG": {
+      "first_seen_unix": 1797223276,
+      "last_seen_unix": 1797223276,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0
+    },
     "DgwsLR7CITE": {
       "first_seen_unix": 1797122267,
       "last_seen_unix": 1797122267,
@@ -178,13 +213,6 @@
       "likes": 72,
       "replies": 1,
       "reposts": 4
-    },
-    "Dg2EsKIEuHK": {
-      "first_seen_unix": 1797122267,
-      "last_seen_unix": 1797122267,
-      "likes": 75,
-      "replies": 2,
-      "reposts": 2
     },
     "DgvqQZrCAVt": {
       "first_seen_unix": 1797122267,
@@ -8374,34 +8402,6 @@
       "last_seen_unix": 1794204006,
       "likes": 25,
       "replies": 8,
-      "reposts": 0
-    },
-    "DfgjstoEUf9": {
-      "first_seen_unix": 1794204006,
-      "last_seen_unix": 1794204006,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0
-    },
-    "DffBMMXDTTD": {
-      "first_seen_unix": 1794204006,
-      "last_seen_unix": 1794204006,
-      "likes": 5,
-      "replies": 3,
-      "reposts": 0
-    },
-    "DffUlNxmrS7": {
-      "first_seen_unix": 1794204006,
-      "last_seen_unix": 1794204006,
-      "likes": 3,
-      "replies": 2,
-      "reposts": 0
-    },
-    "DffEB5njNyn": {
-      "first_seen_unix": 1794204006,
-      "last_seen_unix": 1794204006,
-      "likes": 0,
-      "replies": 3,
       "reposts": 0
     }
   }
