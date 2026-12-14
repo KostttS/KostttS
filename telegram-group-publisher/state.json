@@ -20,7 +20,8 @@
     "separate-payment-attempts",
     "202612-cablemap-port-trace",
     "202612-roadhelp-distance",
-    "202612-app-offline"
+    "202612-app-offline",
+    "202612-backend-backup"
   ],
   "history": [
     {
@@ -262,7 +263,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-backend-backup",
+      "message_id": 380,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-14T05:05:03.581227+02:00",
+      "caption_sha256": "14558945a2144b51d2da0f4dc8c8237a049f6fc8ad32442b992660f77b651f18",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-06"
+  "last_publish_date": "2026-12-14"
 }
