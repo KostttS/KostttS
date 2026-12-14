@@ -1,1 +1,1 @@
-Publish and pin the updated services advertisement, replacing the welcome pin.
+2026-12-14: resume normal publication of the next unpublished Telegram queue item.
