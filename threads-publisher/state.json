@@ -228,9 +228,10 @@
     "threads-2026-11-06-hero-customer-wait",
     "threads-2026-11-07-agency-mvp-scope",
     "threads-2026-11-07-hero-free-vs-ads",
-    "threads-2026-12-13-restart-19"
+    "threads-2026-12-13-restart-19",
+    "threads-2026-12-16-restart-07"
   ],
-  "last_run_at": "2026-12-13T19:06:32.192682+00:00",
+  "last_run_at": "2026-12-16T07:30:08.240339+00:00",
   "published_reply_ids": [
     "reply-2026-09-11-001",
     "reply-2026-09-11-002",
@@ -314,11 +315,11 @@
     "reply-2026-10-24-shalom-hummus",
     "reply-2026-10-30-kurosolutions-booking-sync"
   ],
-  "last_discovery_at": "2026-12-15T15:47:47.200635+00:00",
+  "last_discovery_at": "2026-12-16T07:31:04.327703+00:00",
   "last_discovery_had_errors": false,
-  "last_discovery_run_id": "49580355293",
+  "last_discovery_run_id": "49744244234",
   "last_discovery_run_attempt": "1",
-  "last_discovery_artifact_name": "threads-runtime-49580355293-1",
+  "last_discovery_artifact_name": "threads-runtime-49744244234-1",
   "failed_reply_ids": {
     "reply-2026-10-29-bike-taxi-mvp": {
       "reply_to_id": "4016165537571250202",
