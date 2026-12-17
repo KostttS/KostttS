@@ -22,7 +22,8 @@
     "202612-roadhelp-distance",
     "202612-app-offline",
     "202612-backend-backup",
-    "202612-payments-return"
+    "202612-payments-return",
+    "202612-push-relevance"
   ],
   "history": [
     {
@@ -288,7 +289,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-push-relevance",
+      "message_id": 382,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-17T19:43:31.519588+02:00",
+      "caption_sha256": "34bc3a40c930279e7aea05dab18bb2cb21995211158f33b8cc3b817f08eba50b",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-16"
+  "last_publish_date": "2026-12-17"
 }
