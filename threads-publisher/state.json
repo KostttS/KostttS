@@ -231,9 +231,10 @@
     "threads-2026-12-13-restart-19",
     "threads-2026-12-16-restart-07",
     "threads-2026-12-16-restart-17",
-    "threads-2026-12-17-restart-07"
+    "threads-2026-12-17-restart-07",
+    "threads-2026-12-18-restart-07"
   ],
-  "last_run_at": "2026-12-17T18:05:58.251637+00:00",
+  "last_run_at": "2026-12-18T18:19:57.052310+00:00",
   "published_reply_ids": [
     "reply-2026-09-11-001",
     "reply-2026-09-11-002",
@@ -317,11 +318,11 @@
     "reply-2026-10-24-shalom-hummus",
     "reply-2026-10-30-kurosolutions-booking-sync"
   ],
-  "last_discovery_at": "2026-12-18T13:27:59.921484+00:00",
+  "last_discovery_at": "2026-12-18T18:20:50.095498+00:00",
   "last_discovery_had_errors": false,
-  "last_discovery_run_id": "50304854777",
+  "last_discovery_run_id": "50359150293",
   "last_discovery_run_attempt": "1",
-  "last_discovery_artifact_name": "threads-runtime-50304854777-1",
+  "last_discovery_artifact_name": "threads-runtime-50359150293-1",
   "failed_reply_ids": {
     "reply-2026-10-29-bike-taxi-mvp": {
       "reply_to_id": "4016165537571250202",
