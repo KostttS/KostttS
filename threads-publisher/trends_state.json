@@ -1,15 +1,589 @@
 {
   "schema_version": 3,
-  "last_slot": "2026-12-19 00",
-  "last_scan_at": "2026-12-18T22:12:43.836457+00:00",
+  "last_slot": "2026-12-19 08",
+  "last_scan_at": "2026-12-19T06:54:29.314940+00:00",
   "status": "verified_public_sample",
   "posts": {
     "Dg8KXRBkfhR": {
       "first_seen_unix": 1797445084,
-      "last_seen_unix": 1797631963,
+      "last_seen_unix": 1797663269,
       "likes": 1491,
       "replies": 158,
       "reposts": 3
+    },
+    "DhDO0k6EQLC": {
+      "first_seen_unix": 1797530816,
+      "last_seen_unix": 1797663269,
+      "likes": 41,
+      "replies": 61,
+      "reposts": 1
+    },
+    "DhCj7NjiMil": {
+      "first_seen_unix": 1797511846,
+      "last_seen_unix": 1797663269,
+      "likes": 549,
+      "replies": 87,
+      "reposts": 1
+    },
+    "Dg4zC2rkqq5": {
+      "first_seen_unix": 1797223276,
+      "last_seen_unix": 1797663269,
+      "likes": 813,
+      "replies": 11,
+      "reposts": 55
+    },
+    "Dg928XbkqYz": {
+      "first_seen_unix": 1797487269,
+      "last_seen_unix": 1797663269,
+      "likes": 320,
+      "replies": 3,
+      "reposts": 19
+    },
+    "Dg_93dJGEfF": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 7844,
+      "replies": 117,
+      "reposts": 830
+    },
+    "Dg-Mfcjm00z": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 6174,
+      "replies": 143,
+      "reposts": 1001
+    },
+    "Dg8GPXUG6BY": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 9166,
+      "replies": 142,
+      "reposts": 188
+    },
+    "Dg5gQkhES2P": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 6964,
+      "replies": 256,
+      "reposts": 878
+    },
+    "Dg-EItIETjg": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 3606,
+      "replies": 541,
+      "reposts": 276
+    },
+    "DhA0ojSlVbD": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 3542,
+      "replies": 39,
+      "reposts": 129
+    },
+    "Dg8n80Vm4Eh": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 3096,
+      "replies": 113,
+      "reposts": 211
+    },
+    "DhDshx1qIcy": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 9787,
+      "replies": 275,
+      "reposts": 908
+    },
+    "DhCZptemgpW": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 4372,
+      "replies": 37,
+      "reposts": 242
+    },
+    "DhEdUuziDZi": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 1967,
+      "replies": 155,
+      "reposts": 33
+    },
+    "DhDAzrRI-V0": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 135,
+      "replies": 12,
+      "reposts": 5
+    },
+    "DhFixN9iAa-": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhGD2rvCBJ2": {
+      "first_seen_unix": 1797631963,
+      "last_seen_unix": 1797663269,
+      "likes": 3,
+      "replies": 3,
+      "reposts": 0
+    },
+    "Dg-qx7OmqW7": {
+      "first_seen_unix": 1797487269,
+      "last_seen_unix": 1797663269,
+      "likes": 8038,
+      "replies": 190,
+      "reposts": 485
+    },
+    "DhA7rK5w6Ve": {
+      "first_seen_unix": 1797487269,
+      "last_seen_unix": 1797663269,
+      "likes": 2913,
+      "replies": 32,
+      "reposts": 63
+    },
+    "Dg3i2-SpciS": {
+      "first_seen_unix": 1797487269,
+      "last_seen_unix": 1797663269,
+      "likes": 2722,
+      "replies": 77,
+      "reposts": 26
+    },
+    "Dg8QOPkGwgA": {
+      "first_seen_unix": 1797487269,
+      "last_seen_unix": 1797663269,
+      "likes": 559,
+      "replies": 65,
+      "reposts": 24
+    },
+    "DhA_u_KkcWM": {
+      "first_seen_unix": 1797445084,
+      "last_seen_unix": 1797663269,
+      "likes": 2881,
+      "replies": 149,
+      "reposts": 150
+    },
+    "DhEPwPuE-vb": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 131973,
+      "replies": 1944,
+      "reposts": 6634
+    },
+    "Dg-7iYJI1AT": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 18162,
+      "replies": 7160,
+      "reposts": 274
+    },
+    "DhDLiucgA7Q": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 15068,
+      "replies": 1526,
+      "reposts": 517
+    },
+    "Dg-CZFgo1gS": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 30293,
+      "replies": 426,
+      "reposts": 1568
+    },
+    "Dg6DROBEs26": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 36909,
+      "replies": 114,
+      "reposts": 2528
+    },
+    "DhANCO6j-YU": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 20143,
+      "replies": 587,
+      "reposts": 1275
+    },
+    "Dg8OPEjm0Jn": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 25914,
+      "replies": 179,
+      "reposts": 637
+    },
+    "Dg5ZdO5lFyl": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 28456,
+      "replies": 460,
+      "reposts": 58
+    },
+    "DhDclzcgDJJ": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 20975,
+      "replies": 218,
+      "reposts": 1580
+    },
+    "DhEIO63I0eg": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 11856,
+      "replies": 612,
+      "reposts": 1684
+    },
+    "Dg2SRUQCPTe": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 17611,
+      "replies": 1904,
+      "reposts": 1542
+    },
+    "Dg_AQQQEfKM": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 12690,
+      "replies": 483,
+      "reposts": 51
+    },
+    "Dg8IMj5mDmM": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 9799,
+      "replies": 427,
+      "reposts": 766
+    },
+    "DhDk-73GvDF": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 4914,
+      "replies": 96,
+      "reposts": 239
+    },
+    "DhBdTkXjYz6": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 3605,
+      "replies": 262,
+      "reposts": 235
+    },
+    "DhAyQIqnx0Z": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 4156,
+      "replies": 138,
+      "reposts": 101
+    },
+    "Dg8Y6Cjj9RH": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 5065,
+      "replies": 245,
+      "reposts": 46
+    },
+    "DhD4UcMFPfS": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 1262,
+      "replies": 85,
+      "reposts": 159
+    },
+    "Dg8nE2glKMZ": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 3668,
+      "replies": 98,
+      "reposts": 70
+    },
+    "Dg41lfoG_ra": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 28,
+      "replies": 119,
+      "reposts": 1
+    },
+    "DhBDzWNEudf": {
+      "first_seen_unix": 1797445084,
+      "last_seen_unix": 1797663269,
+      "likes": 6,
+      "replies": 6,
+      "reposts": 0
+    },
+    "DhGIYKSIOqt": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 18536,
+      "replies": 469,
+      "reposts": 661
+    },
+    "DhFn4pQmPWf": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 8114,
+      "replies": 692,
+      "reposts": 664
+    },
+    "DhF-EajFCeA": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 3270,
+      "replies": 39,
+      "reposts": 645
+    },
+    "DhDr_G4mnnN": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 3405,
+      "replies": 15,
+      "reposts": 611
+    },
+    "DhEcfQboDK0": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 2566,
+      "replies": 146,
+      "reposts": 325
+    },
+    "DhD-wr4ExC4": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 2836,
+      "replies": 105,
+      "reposts": 151
+    },
+    "DhD-rMeDI3e": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 2171,
+      "replies": 6,
+      "reposts": 12
+    },
+    "DhD_83aG-zr": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 297,
+      "replies": 19,
+      "reposts": 13
+    },
+    "Dg-jwljk9z_": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 17,
+      "replies": 23,
+      "reposts": 0
+    },
+    "DhDDdIfks4H": {
+      "first_seen_unix": 1797618072,
+      "last_seen_unix": 1797663269,
+      "likes": 9,
+      "replies": 0,
+      "reposts": 0
+    },
+    "Dg5KmJ9JExa": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 8932,
+      "replies": 163,
+      "reposts": 363
+    },
+    "DhDAM3GGtE3": {
+      "first_seen_unix": 1797576464,
+      "last_seen_unix": 1797663269,
+      "likes": 5786,
+      "replies": 186,
+      "reposts": 58
+    },
+    "Dg_w6nWiHQW": {
+      "first_seen_unix": 1797466460,
+      "last_seen_unix": 1797663269,
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhGUfF2IOc_": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 19217,
+      "replies": 278,
+      "reposts": 1186
+    },
+    "DhBDnPfGOQK": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 21642,
+      "replies": 161,
+      "reposts": 1198
+    },
+    "Dg3qdOQnMfG": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 29447,
+      "replies": 296,
+      "reposts": 1681
+    },
+    "DhGaT22k6yt": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 6301,
+      "replies": 108,
+      "reposts": 1151
+    },
+    "DhGpeg-GCyV": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 7122,
+      "replies": 38,
+      "reposts": 578
+    },
+    "DhF6tBwsWA9": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 7348,
+      "replies": 194,
+      "reposts": 963
+    },
+    "DhG8fnSOGFU": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 3231,
+      "replies": 67,
+      "reposts": 83
+    },
+    "DhHavXQHl2M": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 1098,
+      "replies": 49,
+      "reposts": 238
+    },
+    "DhGEQSJmLKt": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 2323,
+      "replies": 101,
+      "reposts": 79
+    },
+    "DhF_eqKCB0R": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 1917,
+      "replies": 28,
+      "reposts": 209
+    },
+    "DhCquH8mKds": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 2122,
+      "replies": 95,
+      "reposts": 270
+    },
+    "DhG5HiHjQRQ": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 37,
+      "replies": 79,
+      "reposts": 0
+    },
+    "Dg-a9yQmqEy": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 325,
+      "replies": 125,
+      "reposts": 12
+    },
+    "DhGezqeDWJ9": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 230,
+      "replies": 4,
+      "reposts": 2
+    },
+    "DhHpms0ozMV": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 9,
+      "replies": 9,
+      "reposts": 0
+    },
+    "DhFuYaBCI31": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 70,
+      "replies": 16,
+      "reposts": 0
+    },
+    "DhC-uVkE3o8": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 11,
+      "replies": 0,
+      "reposts": 49
+    },
+    "DhHpiT5HnRw": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0
+    },
+    "DhFMyo_CCjG": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 1,
+      "replies": 0,
+      "reposts": 1
+    },
+    "DhFX-u4jKlU": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhGKscNkWZc": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhHuvgzl3vO": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhHtHoWiCNx": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhHuXDzgPmR": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhHumMuj-uf": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    },
+    "DhHfeYSn5FS": {
+      "first_seen_unix": 1797663269,
+      "last_seen_unix": 1797663269,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
     },
     "Dg04q6pEhtT": {
       "first_seen_unix": 1797122267,
@@ -18,117 +592,12 @@
       "replies": 10,
       "reposts": 12
     },
-    "DhDO0k6EQLC": {
-      "first_seen_unix": 1797530816,
-      "last_seen_unix": 1797631963,
-      "likes": 41,
-      "replies": 60,
-      "reposts": 1
-    },
     "DhDOpY1jGVz": {
       "first_seen_unix": 1797530816,
       "last_seen_unix": 1797631963,
       "likes": 20,
       "replies": 0,
       "reposts": 0
-    },
-    "DhCj7NjiMil": {
-      "first_seen_unix": 1797511846,
-      "last_seen_unix": 1797631963,
-      "likes": 548,
-      "replies": 86,
-      "reposts": 1
-    },
-    "Dg4zC2rkqq5": {
-      "first_seen_unix": 1797223276,
-      "last_seen_unix": 1797631963,
-      "likes": 813,
-      "replies": 11,
-      "reposts": 55
-    },
-    "Dg928XbkqYz": {
-      "first_seen_unix": 1797487269,
-      "last_seen_unix": 1797631963,
-      "likes": 320,
-      "replies": 3,
-      "reposts": 19
-    },
-    "Dg_93dJGEfF": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797631963,
-      "likes": 7841,
-      "replies": 116,
-      "reposts": 829
-    },
-    "Dg-Mfcjm00z": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797631963,
-      "likes": 6174,
-      "replies": 143,
-      "reposts": 1001
-    },
-    "Dg8GPXUG6BY": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797631963,
-      "likes": 9160,
-      "replies": 142,
-      "reposts": 188
-    },
-    "Dg5gQkhES2P": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797631963,
-      "likes": 6964,
-      "replies": 256,
-      "reposts": 878
-    },
-    "Dg-EItIETjg": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797631963,
-      "likes": 3606,
-      "replies": 541,
-      "reposts": 276
-    },
-    "DhA0ojSlVbD": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797631963,
-      "likes": 3542,
-      "replies": 39,
-      "reposts": 129
-    },
-    "Dg8n80Vm4Eh": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797631963,
-      "likes": 3095,
-      "replies": 113,
-      "reposts": 211
-    },
-    "DhDshx1qIcy": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797631963,
-      "likes": 9510,
-      "replies": 259,
-      "reposts": 876
-    },
-    "DhCZptemgpW": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797631963,
-      "likes": 4358,
-      "replies": 37,
-      "reposts": 241
-    },
-    "DhEdUuziDZi": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797631963,
-      "likes": 1809,
-      "replies": 143,
-      "reposts": 27
-    },
-    "DhDAzrRI-V0": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797631963,
-      "likes": 135,
-      "replies": 12,
-      "reposts": 5
     },
     "Dg8X853Dr7p": {
       "first_seen_unix": 1797576464,
@@ -162,13 +631,6 @@
       "first_seen_unix": 1797618072,
       "last_seen_unix": 1797631963,
       "likes": 43,
-      "replies": 0,
-      "reposts": 0
-    },
-    "DhFixN9iAa-": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797631963,
-      "likes": 0,
       "replies": 0,
       "reposts": 0
     },
@@ -393,13 +855,6 @@
       "first_seen_unix": 1797631963,
       "last_seen_unix": 1797631963,
       "likes": 2,
-      "replies": 1,
-      "reposts": 0
-    },
-    "DhGD2rvCBJ2": {
-      "first_seen_unix": 1797631963,
-      "last_seen_unix": 1797631963,
-      "likes": 3,
       "replies": 1,
       "reposts": 0
     },
@@ -718,40 +1173,12 @@
       "replies": 2,
       "reposts": 0
     },
-    "Dg-qx7OmqW7": {
-      "first_seen_unix": 1797487269,
-      "last_seen_unix": 1797618072,
-      "likes": 8008,
-      "replies": 187,
-      "reposts": 480
-    },
-    "DhA7rK5w6Ve": {
-      "first_seen_unix": 1797487269,
-      "last_seen_unix": 1797618072,
-      "likes": 2913,
-      "replies": 32,
-      "reposts": 63
-    },
-    "Dg3i2-SpciS": {
-      "first_seen_unix": 1797487269,
-      "last_seen_unix": 1797618072,
-      "likes": 2722,
-      "replies": 77,
-      "reposts": 26
-    },
     "Dg1jn_XDsgA": {
       "first_seen_unix": 1797487269,
       "last_seen_unix": 1797618072,
       "likes": 1399,
       "replies": 124,
       "reposts": 2
-    },
-    "Dg8QOPkGwgA": {
-      "first_seen_unix": 1797487269,
-      "last_seen_unix": 1797618072,
-      "likes": 559,
-      "replies": 65,
-      "reposts": 24
     },
     "Dg0nfUgEgpH": {
       "first_seen_unix": 1797122267,
@@ -767,90 +1194,6 @@
       "replies": 95,
       "reposts": 758
     },
-    "DhA_u_KkcWM": {
-      "first_seen_unix": 1797445084,
-      "last_seen_unix": 1797618072,
-      "likes": 2880,
-      "replies": 148,
-      "reposts": 150
-    },
-    "DhEPwPuE-vb": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 120676,
-      "replies": 1778,
-      "reposts": 6116
-    },
-    "Dg-7iYJI1AT": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 18116,
-      "replies": 7049,
-      "reposts": 274
-    },
-    "DhDLiucgA7Q": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 14741,
-      "replies": 1509,
-      "reposts": 515
-    },
-    "Dg-CZFgo1gS": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 30285,
-      "replies": 426,
-      "reposts": 1567
-    },
-    "Dg6DROBEs26": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 36893,
-      "replies": 113,
-      "reposts": 2526
-    },
-    "DhANCO6j-YU": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 20116,
-      "replies": 579,
-      "reposts": 1273
-    },
-    "Dg8OPEjm0Jn": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 25913,
-      "replies": 179,
-      "reposts": 637
-    },
-    "Dg5ZdO5lFyl": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 28452,
-      "replies": 460,
-      "reposts": 58
-    },
-    "DhDclzcgDJJ": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 20641,
-      "replies": 215,
-      "reposts": 1558
-    },
-    "DhEIO63I0eg": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 10575,
-      "replies": 535,
-      "reposts": 1518
-    },
-    "Dg2SRUQCPTe": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 17611,
-      "replies": 1903,
-      "reposts": 1542
-    },
     "Dg_bfguFfk7": {
       "first_seen_unix": 1797576464,
       "last_seen_unix": 1797618072,
@@ -865,20 +1208,6 @@
       "replies": 134,
       "reposts": 79
     },
-    "Dg_AQQQEfKM": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 12690,
-      "replies": 483,
-      "reposts": 51
-    },
-    "Dg8IMj5mDmM": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 9797,
-      "replies": 426,
-      "reposts": 766
-    },
     "DhAsApjEU1o": {
       "first_seen_unix": 1797576464,
       "last_seen_unix": 1797618072,
@@ -886,61 +1215,12 @@
       "replies": 1258,
       "reposts": 17
     },
-    "DhDk-73GvDF": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 4608,
-      "replies": 93,
-      "reposts": 225
-    },
-    "DhBdTkXjYz6": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 3597,
-      "replies": 261,
-      "reposts": 234
-    },
     "DhCaIfCEuXk": {
       "first_seen_unix": 1797576464,
       "last_seen_unix": 1797618072,
       "likes": 4470,
       "replies": 73,
       "reposts": 33
-    },
-    "DhAyQIqnx0Z": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 4152,
-      "replies": 137,
-      "reposts": 101
-    },
-    "Dg8Y6Cjj9RH": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 5064,
-      "replies": 245,
-      "reposts": 46
-    },
-    "DhD4UcMFPfS": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 1236,
-      "replies": 84,
-      "reposts": 155
-    },
-    "Dg8nE2glKMZ": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 3668,
-      "replies": 98,
-      "reposts": 70
-    },
-    "Dg41lfoG_ra": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797618072,
-      "likes": 28,
-      "replies": 118,
-      "reposts": 1
     },
     "Dg1P5PfE06o": {
       "first_seen_unix": 1797576464,
@@ -963,13 +1243,6 @@
       "replies": 0,
       "reposts": 0
     },
-    "DhBDzWNEudf": {
-      "first_seen_unix": 1797445084,
-      "last_seen_unix": 1797618072,
-      "likes": 6,
-      "replies": 6,
-      "reposts": 0
-    },
     "Dg-xkiVmFrN": {
       "first_seen_unix": 1797487269,
       "last_seen_unix": 1797618072,
@@ -983,13 +1256,6 @@
       "likes": 37346,
       "replies": 369,
       "reposts": 1571
-    },
-    "DhGIYKSIOqt": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 5645,
-      "replies": 196,
-      "reposts": 296
     },
     "DhD_xjJEhrI": {
       "first_seen_unix": 1797618072,
@@ -1005,13 +1271,6 @@
       "replies": 209,
       "reposts": 1060
     },
-    "DhFn4pQmPWf": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 4439,
-      "replies": 420,
-      "reposts": 371
-    },
     "Dg_3wEtFTzu": {
       "first_seen_unix": 1797618072,
       "last_seen_unix": 1797618072,
@@ -1025,34 +1284,6 @@
       "likes": 11786,
       "replies": 640,
       "reposts": 20
-    },
-    "DhF-EajFCeA": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 1599,
-      "replies": 28,
-      "reposts": 380
-    },
-    "DhDr_G4mnnN": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 3117,
-      "replies": 12,
-      "reposts": 545
-    },
-    "DhEcfQboDK0": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 1840,
-      "replies": 108,
-      "reposts": 260
-    },
-    "DhD-wr4ExC4": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 2522,
-      "replies": 93,
-      "reposts": 135
     },
     "Dg5c62gmrCR": {
       "first_seen_unix": 1797618072,
@@ -1068,13 +1299,6 @@
       "replies": 29,
       "reposts": 216
     },
-    "DhD-rMeDI3e": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 1944,
-      "replies": 6,
-      "reposts": 11
-    },
     "DhGBcrlktPg": {
       "first_seen_unix": 1797618072,
       "last_seen_unix": 1797618072,
@@ -1089,25 +1313,11 @@
       "replies": 19,
       "reposts": 2
     },
-    "DhD_83aG-zr": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 250,
-      "replies": 17,
-      "reposts": 13
-    },
     "DhGNC88EU0p": {
       "first_seen_unix": 1797618072,
       "last_seen_unix": 1797618072,
       "likes": 0,
       "replies": 9,
-      "reposts": 0
-    },
-    "Dg-jwljk9z_": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 17,
-      "replies": 23,
       "reposts": 0
     },
     "DhGBrpfjZml": {
@@ -1177,13 +1387,6 @@
       "first_seen_unix": 1797618072,
       "last_seen_unix": 1797618072,
       "likes": 1,
-      "replies": 0,
-      "reposts": 0
-    },
-    "DhDDdIfks4H": {
-      "first_seen_unix": 1797618072,
-      "last_seen_unix": 1797618072,
-      "likes": 9,
       "replies": 0,
       "reposts": 0
     },
@@ -1326,20 +1529,6 @@
       "likes": 3831,
       "replies": 573,
       "reposts": 827
-    },
-    "Dg5KmJ9JExa": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797576464,
-      "likes": 8932,
-      "replies": 163,
-      "reposts": 363
-    },
-    "DhDAM3GGtE3": {
-      "first_seen_unix": 1797576464,
-      "last_seen_unix": 1797576464,
-      "likes": 3361,
-      "replies": 88,
-      "reposts": 33
     },
     "Dg0N_EjFS2e": {
       "first_seen_unix": 1797576464,
@@ -3967,13 +4156,6 @@
       "reposts": 0
     },
     "DhAHpwgkqC_": {
-      "first_seen_unix": 1797466460,
-      "last_seen_unix": 1797466460,
-      "likes": 1,
-      "replies": 0,
-      "reposts": 0
-    },
-    "Dg_w6nWiHQW": {
       "first_seen_unix": 1797466460,
       "last_seen_unix": 1797466460,
       "likes": 1,
@@ -8220,188 +8402,6 @@
       "last_seen_unix": 1794739272,
       "likes": 40,
       "replies": 7,
-      "reposts": 0
-    },
-    "Dfmpo3Kj2EP": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 124,
-      "replies": 3,
-      "reposts": 9
-    },
-    "Dfo3PZUAE_G": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 38,
-      "replies": 22,
-      "reposts": 2
-    },
-    "Dfub2EcFVNg": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 18,
-      "replies": 11,
-      "reposts": 0
-    },
-    "DfwgO3uiN1j": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 2,
-      "replies": 1,
-      "reposts": 2
-    },
-    "DfsXBLeoUnr": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 57,
-      "replies": 5,
-      "reposts": 0
-    },
-    "DfwioMHjiGm": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 4,
-      "replies": 1,
-      "reposts": 0
-    },
-    "DfvZxjmgTIr": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 16,
-      "replies": 4,
-      "reposts": 0
-    },
-    "DfvNAAOmg2P": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 10,
-      "replies": 6,
-      "reposts": 0
-    },
-    "DfwIYhYAESz": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 2,
-      "replies": 4,
-      "reposts": 0
-    },
-    "Dfuhsv-jekH": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 23,
-      "replies": 3,
-      "reposts": 1
-    },
-    "DfwfRthAFQ7": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 0,
-      "replies": 2,
-      "reposts": 0
-    },
-    "DfwXCbnig1n": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 4,
-      "replies": 2,
-      "reposts": 0
-    },
-    "DfwRhqyE_Uh": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 1,
-      "replies": 3,
-      "reposts": 0
-    },
-    "Dfwgq_ijifM": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 2,
-      "replies": 1,
-      "reposts": 0
-    },
-    "DfwjS2HjOze": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0
-    },
-    "DfwQmB6DSU1": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 11,
-      "replies": 0,
-      "reposts": 0
-    },
-    "DfuQisJE17x": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 17,
-      "replies": 3,
-      "reposts": 0
-    },
-    "Dfu0inKkqpO": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 2,
-      "replies": 5,
-      "reposts": 0
-    },
-    "Dfwh8pqFisC": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0
-    },
-    "DfwSSlrkZW7": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 1,
-      "replies": 2,
-      "reposts": 0
-    },
-    "Dfu3bg3keEx": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 5,
-      "replies": 4,
-      "reposts": 0
-    },
-    "Dfu1JF5k07e": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 12,
-      "replies": 2,
-      "reposts": 0
-    },
-    "Dfu5ckeEQNO": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 3,
-      "replies": 4,
-      "reposts": 0
-    },
-    "Dfwdx13kZaz": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 1,
-      "replies": 1,
-      "reposts": 0
-    },
-    "Dfuif-HIJkB": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 20,
-      "replies": 0,
-      "reposts": 0
-    },
-    "DfkP900jZmF": {
-      "first_seen_unix": 1794739272,
-      "last_seen_unix": 1794739272,
-      "likes": 22,
-      "replies": 5,
       "reposts": 0
     }
   }
