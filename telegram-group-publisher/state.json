@@ -24,7 +24,8 @@
     "202612-backend-backup",
     "202612-payments-return",
     "202612-push-relevance",
-    "202612-privacy-location"
+    "202612-privacy-location",
+    "202612-release-check"
   ],
   "history": [
     {
@@ -314,7 +315,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-release-check",
+      "message_id": 384,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-20T18:55:48.714157+02:00",
+      "caption_sha256": "51a48bc3ce26850706dd321985239a8928b59f01c03ce1f8bb42fbaf3cdb42d5",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-18"
+  "last_publish_date": "2026-12-20"
 }
