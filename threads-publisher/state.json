@@ -318,11 +318,11 @@
     "reply-2026-10-24-shalom-hummus",
     "reply-2026-10-30-kurosolutions-booking-sync"
   ],
-  "last_discovery_at": "2026-12-24T16:35:21.579500+00:00",
+  "last_discovery_at": "2026-12-24T21:27:37.668977+00:00",
   "last_discovery_had_errors": false,
-  "last_discovery_run_id": "51625860187",
+  "last_discovery_run_id": "51669849174",
   "last_discovery_run_attempt": "1",
-  "last_discovery_artifact_name": "threads-runtime-51625860187-1",
+  "last_discovery_artifact_name": "threads-runtime-51669849174-1",
   "failed_reply_ids": {
     "reply-2026-10-29-bike-taxi-mvp": {
       "reply_to_id": "4016165537571250202",
