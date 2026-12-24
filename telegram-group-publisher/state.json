@@ -28,7 +28,8 @@
     "202612-release-check",
     "202612-api-timeout",
     "202612-handover-access",
-    "202612-order-status"
+    "202612-order-status",
+    "202612-least-privilege"
   ],
   "history": [
     {
@@ -366,7 +367,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-least-privilege",
+      "message_id": 388,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-24T20:23:04.684580+02:00",
+      "caption_sha256": "174a8922ac90bb755caa950c60e17625d1f22180a64bb4cd4b2cc79bd483ce08",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-23"
+  "last_publish_date": "2026-12-24"
 }
