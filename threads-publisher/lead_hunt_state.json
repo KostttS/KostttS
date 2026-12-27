@@ -1,12 +1,17 @@
 {
   "version": 2,
-  "last_hour": "2026-12-27 21",
-  "last_scan_at": "2026-12-27T19:58:55.991123+00:00",
+  "last_hour": "2026-12-28 01",
+  "last_scan_at": "2026-12-27T23:40:14.255373+00:00",
   "seen": {
     "Dhcx2zxG9p_": {
       "first_seen_at": "2026-12-27T15:37:00.059731+00:00",
-      "last_seen_at": "2026-12-27T19:58:55.991123+00:00",
+      "last_seen_at": "2026-12-27T23:40:14.255373+00:00",
       "url": "https://www.threads.com/@bichibixhii/post/Dhcx2zxG9p_"
+    },
+    "DhdxYc8jZgn": {
+      "first_seen_at": "2026-12-27T23:40:14.255373+00:00",
+      "last_seen_at": "2026-12-27T23:40:14.255373+00:00",
+      "url": "https://www.threads.com/@alphabyteoff/post/DhdxYc8jZgn"
     },
     "DhdlcNNDqVZ": {
       "first_seen_at": "2026-12-27T19:58:55.991123+00:00",
