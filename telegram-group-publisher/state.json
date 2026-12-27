@@ -30,7 +30,8 @@
     "202612-handover-access",
     "202612-order-status",
     "202612-least-privilege",
-    "202612-boatfix-idea"
+    "202612-boatfix-idea",
+    "202612-webhook-repeat"
   ],
   "history": [
     {
@@ -392,7 +393,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202612-webhook-repeat",
+      "message_id": 390,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2026-12-27T19:49:58.068389+02:00",
+      "caption_sha256": "b32772db9b1ab5047cf64d14dd28d3d60ed0b548b42c873631bba878a0340c68",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-25"
+  "last_publish_date": "2026-12-27"
 }
