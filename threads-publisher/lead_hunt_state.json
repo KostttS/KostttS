@@ -1,17 +1,27 @@
 {
   "version": 2,
-  "last_hour": "2026-12-31 04",
-  "last_scan_at": "2026-12-31T02:58:20.205380+00:00",
+  "last_hour": "2026-12-31 12",
+  "last_scan_at": "2026-12-31T10:30:45.967063+00:00",
   "seen": {
+    "Dhk8mOxgITQ": {
+      "first_seen_at": "2026-12-31T02:58:20.205380+00:00",
+      "last_seen_at": "2026-12-31T10:30:45.967063+00:00",
+      "url": "https://www.threads.com/@wyttus/post/Dhk8mOxgITQ"
+    },
+    "Dhe8oZqOUMi": {
+      "first_seen_at": "2026-12-28T12:17:08.388587+00:00",
+      "last_seen_at": "2026-12-31T10:30:45.967063+00:00",
+      "url": "https://www.threads.com/@clockoutearly_ai/post/Dhe8oZqOUMi"
+    },
+    "DhlyG8TB2hu": {
+      "first_seen_at": "2026-12-31T10:30:45.967063+00:00",
+      "last_seen_at": "2026-12-31T10:30:45.967063+00:00",
+      "url": "https://www.threads.com/@theecarbonqueen/post/DhlyG8TB2hu"
+    },
     "Dhhxarrk8uD": {
       "first_seen_at": "2026-12-29T12:58:28.680225+00:00",
       "last_seen_at": "2026-12-31T02:58:20.205380+00:00",
       "url": "https://www.threads.com/@poppingleo/post/Dhhxarrk8uD"
-    },
-    "Dhk8mOxgITQ": {
-      "first_seen_at": "2026-12-31T02:58:20.205380+00:00",
-      "last_seen_at": "2026-12-31T02:58:20.205380+00:00",
-      "url": "https://www.threads.com/@wyttus/post/Dhk8mOxgITQ"
     },
     "DhdxYc8jZgn": {
       "first_seen_at": "2026-12-27T23:40:14.255373+00:00",
@@ -27,11 +37,6 @@
       "first_seen_at": "2026-12-27T15:37:00.059731+00:00",
       "last_seen_at": "2026-12-29T20:42:17.277490+00:00",
       "url": "https://www.threads.com/@bichibixhii/post/Dhcx2zxG9p_"
-    },
-    "Dhe8oZqOUMi": {
-      "first_seen_at": "2026-12-28T12:17:08.388587+00:00",
-      "last_seen_at": "2026-12-28T12:17:08.388587+00:00",
-      "url": "https://www.threads.com/@clockoutearly_ai/post/Dhe8oZqOUMi"
     },
     "DhR6SAoAaB4": {
       "first_seen_at": "2026-12-28T12:17:08.388587+00:00",
