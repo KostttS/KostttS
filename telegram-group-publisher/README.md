@@ -1,6 +1,6 @@
 # Telegram group publisher
 
-Publishes prepared image posts to `@mobileapplication2026` through the official
+Publishes prepared illustrated mini-articles to `@mobileapplication2026` through the official
 Telegram Bot API. It runs entirely in a private GitHub repository; no hosting or
 always-on server is required.
 
@@ -18,6 +18,8 @@ After that, GitHub Actions runs automatically from Sunday through Friday at
 15:00 in `Asia/Jerusalem`. Two UTC triggers cover both Israeli winter
 and summer time; `publisher.py` accepts only the correct local-hour run and
 prevents a second post on the same local date.
+
+Editorial rules: see [EDITORIAL.md](EDITORIAL.md). The publisher rejects unpublished captions shorter than 900 characters or missing the article structure/contact footer. Existing published captions are retained unchanged. All new posts are single photo posts with substantial captions.
 
 The workflow commits only `state.json` after a successful Telegram response.
 The stored history contains the Telegram message ID, timestamp and content hash,

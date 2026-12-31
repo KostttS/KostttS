@@ -33,6 +33,13 @@ TIMEZONE = ZoneInfo("Asia/Jerusalem")
 PUBLISH_WEEKDAYS = {0, 1, 2, 3, 4, 6}  # Sunday through Friday; Saturday off
 PUBLISH_HOUR = 15  # Asia/Jerusalem; workflow runs at both possible UTC offsets
 MAX_CAPTION_LENGTH = 1024
+MIN_UNPUBLISHED_CAPTION_LENGTH = 900
+MIN_ARTICLE_LENGTH = 750
+CONTACT_LINKS = (
+    "oxta.ha@gmail.com",
+    "https://www.behance.net/24512dab",
+    "https://github.com/KostttS",
+)
 
 
 class PublisherError(RuntimeError):
@@ -68,7 +75,10 @@ def save_json_atomic(path: Path, value: Any) -> None:
     os.replace(temp_path, path)
 
 
-def validate_queue(posts: list[dict[str, Any]]) -> None:
+def validate_queue(
+    posts: list[dict[str, Any]], published_ids: set[str] | None = None
+) -> None:
+    published_ids = published_ids or set()
     seen_ids: set[str] = set()
     if not posts:
         raise PublisherError("The post queue is empty.")
@@ -82,11 +92,28 @@ def validate_queue(posts: list[dict[str, Any]]) -> None:
             raise PublisherError(f"Invalid or duplicate id at queue item {index}.")
         if not caption:
             raise PublisherError(f"Missing caption for {post_id}.")
-        if len(caption) > MAX_CAPTION_LENGTH:
+        caption_length = len(caption.encode("utf-16-le")) // 2
+        if caption_length > MAX_CAPTION_LENGTH:
             raise PublisherError(
-                f"Caption {post_id} is {len(caption)} characters; "
+                f"Caption {post_id} is {caption_length} characters; "
                 f"Telegram allows {MAX_CAPTION_LENGTH}."
             )
+        if post_id not in published_ids:
+            # New posts must be substantive illustrated articles, not short
+            # marketing snippets. Historical records are intentionally exempt.
+            article, sep, footer = caption.rpartition("\n\n")
+            if (
+                caption_length < MIN_UNPUBLISHED_CAPTION_LENGTH
+                or not sep
+                or len(article) < MIN_ARTICLE_LENGTH
+                or len([part for part in article.split("\n\n") if part.strip()]) < 4
+                or not all(link in footer for link in CONTACT_LINKS)
+            ):
+                raise PublisherError(
+                    f"Editorial check failed for {post_id}: use at least "
+                    f"{MIN_UNPUBLISHED_CAPTION_LENGTH} characters, a title, "
+                    "three substantive paragraphs, and the contact footer."
+                )
         image_path = ROOT / image_name
         if not image_path.is_file():
             raise PublisherError(f"Image not found for {post_id}: {image_path}")
@@ -213,7 +240,7 @@ def publish(dry_run: bool, scheduled: bool) -> int:
     load_env_file(ENV_PATH)
     posts = load_json(QUEUE_PATH, [])
     state = load_json(STATE_PATH, {"published_ids": [], "history": []})
-    validate_queue(posts)
+    validate_queue(posts, set(state.get("published_ids", [])))
 
     now = datetime.now(TIMEZONE)
     if scheduled:
