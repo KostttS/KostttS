@@ -32,7 +32,8 @@
     "202612-least-privilege",
     "202612-boatfix-idea",
     "202612-webhook-repeat",
-    "202701-editorial-app-or-website"
+    "202701-editorial-app-or-website",
+    "202701-editorial-registration-friction"
   ],
   "history": [
     {
@@ -418,7 +419,19 @@
       "pin_error": null,
       "unpinned_message_id": null,
       "unpin_error": null
+    },
+    {
+      "post_id": "202701-editorial-registration-friction",
+      "message_id": 393,
+      "chat_id": -1002741425073,
+      "chat_username": "mobileapplication2026",
+      "published_at": "2027-01-01T21:30:50.763249+02:00",
+      "caption_sha256": "b8a4f2c7aeb9c129b9b1dbd61fdff996fd2e4badbdd3a7167ddb83311f893d35",
+      "pinned": false,
+      "pin_error": null,
+      "unpinned_message_id": null,
+      "unpin_error": null
     }
   ],
-  "last_publish_date": "2026-12-31"
+  "last_publish_date": "2027-01-01"
 }
